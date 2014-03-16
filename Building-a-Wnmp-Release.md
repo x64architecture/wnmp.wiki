@@ -3,9 +3,9 @@ Building a Wnmp release is a time consuming task, this will show you how to buil
 # Requirements
 * Microsoft Visual Studio 2013 or express version
 * Inno Setup 5.4
-
-### Optional requirements
 * Visual Studio 2008 (If you want to compile CertGen)
+
+***
 
 1. Get the latest version of Wnmp
    ```bash
