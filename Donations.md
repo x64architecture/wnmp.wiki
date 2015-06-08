@@ -1,10 +1,11 @@
-You can make a donation to Wnmp via
-
-PayPal: [Wnmp](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=P7LAQRRNF6AVE)
+You can make a donation to Wnmp [here](https://www.getwnmp.org/donate)
 
 Thank you!
 
 Donors list:
+
+2015:
+* Ingbert Corbe
 
 2013:
 
