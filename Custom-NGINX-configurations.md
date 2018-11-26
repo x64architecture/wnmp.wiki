@@ -1,5 +1,12 @@
 # Custom NGINX configurations
 
+CONTENTS:
+
+- [How to use several different software engines](https://github.com/wnmp/wnmp/wiki/Custom-NGINX-configurations#how-to-use-several-different-software-engines)
+- [Using several local domains](https://github.com/wnmp/wnmp/wiki/Custom-NGINX-configurations#using-several-local-domains)
+- [Force redirect to HTTPS - necessary for phpMyAdmin!](https://github.com/wnmp/wnmp/wiki/Custom-NGINX-configurations#force-redirect-to-https---necessary-for-phpmyadmin)
+- [Including individual config files (recommended for multiple servers / engines)](https://github.com/wnmp/wnmp/wiki/Custom-NGINX-configurations#including-individual-config-files-recommended-for-multiple-servers--engines)
+
 ## How to use several different software engines
 
 The default WNMP configuration uses "localhost" as your local domain name (so if you write "http://localhost" in your browser address bar, your server would send its response).
