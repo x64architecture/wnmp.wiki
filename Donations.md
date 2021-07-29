@@ -1,4 +1,4 @@
-You can make a donation to Wnmp [here](https://www.getwnmp.org/donate)
+You can make a donation to Wnmp [here](https://wnmp.x64architecture.com/donate/)
 
 Thank you!
 
